@@ -15,7 +15,7 @@ Welcome to the SteraR wiki!
 　傾斜屋根モデルについては，屋根タイプ（切妻，寄棟，入母屋，片流れ，町家・長屋）ごとに出力する．建物属性は，”QGIS”で編集する．  
 
 ## 基盤地図情報のダウンロード
-　インターネット・ブラウザで，国土地理院の「基盤地図情報　ダウンロードサービス」サイトにアクセスする．（https://www.gsi.go.jp/kiban/index.html）  
+　インターネット・ブラウザで，国土地理院の「基盤地図情報　ダウンロードサービス」サイト（https://www.gsi.go.jp/kiban/index.html）にアクセスする．  
 
 ![image](https://user-images.githubusercontent.com/21374896/157604803-f90a3daf-ecc1-4f1d-b5f6-d4626338fc3b.png)  
 
