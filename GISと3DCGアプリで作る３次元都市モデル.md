@@ -70,3 +70,8 @@ Welcome to the SteraR wiki!
 
 ![image](https://user-images.githubusercontent.com/21374896/157610906-8f433010-eced-4ae0-bf60-43c6e88f135c.png)
 
+　左上のレイヤーリストの番号を右クリックし，「全て非表示」を選択する．  
+
+![image](https://user-images.githubusercontent.com/21374896/157611779-dc2431d7-3ed7-4e29-8ebe-6cd54a97d9fc.png)  
+
+　続いて，レイヤーリストの「建築物」，「道路の構成線」，「道路縁」をクリックする．  
