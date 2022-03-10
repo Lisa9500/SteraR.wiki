@@ -52,11 +52,7 @@ Welcome to the SteraR wiki!
 ## Shapeファイルへの変換方法
 　基盤地図ビューアをダウンロードするため，ダウンロードファイル形式を選択する画面に戻り，「符号化規則、ファイル仕様書、表示ソフトウェア等」をクリックする．  
 
-![image](https://user-images.githubusercontent.com/21374896/157609465-966bb588-5d06-44d1-b3e3-c61d0b07788e.png)  
-
 ![image](https://user-images.githubusercontent.com/21374896/157609508-24d6cea7-82eb-4f90-bb15-33e14bacfff3.png)  
-
-![image](https://user-images.githubusercontent.com/21374896/157609853-bae51283-bf91-4bbf-8451-65c430a7bfd8.png)
 
 　画面をスクロールすると下の方に表示ソフトウェアとある．「基盤地図情報ビューア」をクリックする．  
 
