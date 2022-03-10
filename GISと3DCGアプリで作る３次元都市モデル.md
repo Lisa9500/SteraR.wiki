@@ -47,6 +47,30 @@ Welcome to the SteraR wiki!
 
 ![image](https://user-images.githubusercontent.com/21374896/157607086-c8b4dece-d165-47d1-aa98-e84669b87084.png)  
 
+　ダウンロードフォルダに「PackDLMap」という圧縮されたフォルダが保存される．  
 
+## Shapeファイルへの変換方法
+　基盤地図ビューアをダウンロードするため，ダウンロードファイル形式を選択する画面に戻り，「符号化規則、ファイル仕様書、表示ソフトウェア等」をクリックする．  
 
+![image](https://user-images.githubusercontent.com/21374896/157609465-966bb588-5d06-44d1-b3e3-c61d0b07788e.png)  
+
+![image](https://user-images.githubusercontent.com/21374896/157609508-24d6cea7-82eb-4f90-bb15-33e14bacfff3.png)  
+
+![image](https://user-images.githubusercontent.com/21374896/157609853-bae51283-bf91-4bbf-8451-65c430a7bfd8.png)
+
+　画面をスクロールすると下の方に表示ソフトウェアとある．「基盤地図情報ビューア」をクリックする．  
+
+![image](https://user-images.githubusercontent.com/21374896/157610118-ca232254-0d0d-4b51-854d-d9867097bb27.png)  
+
+　ダウンロードフォルダに「FGDV」という圧縮されたフォルダが保存される．このフォルダをダブルクリックする．「FGDV」という圧縮されていないフォルダがある．これを任意の場所（ドキュメントライブラリなど）にドラッグもしくはコピー＆ペーストする．基盤地図情報等をダウンロードした「PackDLMap」という圧縮されたフォルダも，任意の場所に移動しておく．  
+
+![image](https://user-images.githubusercontent.com/21374896/157610318-35e9d3ff-0d66-459a-965e-4ab7a594c074.png)  
+
+　「FGDV」フォルダを開く．“FGDV”というソフトウェアがある．これをダブルクリックする．すると“基盤地図情報ビューア”が立ち上がる．  
+
+![image](https://user-images.githubusercontent.com/21374896/157610544-de83ec32-3861-46ae-9acc-a11d8a2243f3.png)  
+
+　基盤地図情報の画面に，ダウンロードした「PackDLMap」をドラッグアンドドロップする．すると，全てのデータが表示される．  
+
+![image](https://user-images.githubusercontent.com/21374896/157610906-8f433010-eced-4ae0-bf60-43c6e88f135c.png)
 
