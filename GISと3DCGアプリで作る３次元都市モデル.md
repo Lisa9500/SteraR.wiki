@@ -18,7 +18,13 @@ Welcome to the SteraR wiki!
 　インターネット・ブラウザで，国土地理院の「基盤地図情報　ダウンロードサービス」サイト（https://www.gsi.go.jp/kiban/index.html　2022年3月現在）にアクセスする．
 ![image](https://user-images.githubusercontent.com/21374896/157604803-f90a3daf-ecc1-4f1d-b5f6-d4626338fc3b.png)  
 
-　ログインする．初めて利用する場合は，新規登録が必要である．IDとパスワードを入力するとアンケートの画面に変わる．それぞれの利用目的をチェックして次に進む．ダウンロードファイル形式を選択する画面では，まず「基本項目」を選択する．
+　ログインする．初めて利用する場合は，新規登録が必要である．IDとパスワードを入力するとアンケートの画面に変わる．それぞれの利用目的をチェックして次に進む．  
+
+![image](https://user-images.githubusercontent.com/21374896/157607337-c9a4571c-31df-48b9-94da-a8e2297474e6.png)  
+
+![image](https://user-images.githubusercontent.com/21374896/157607383-a08b79a6-4761-4b20-9085-e6e138921655.png)  
+
+　ダウンロードファイル形式を選択する画面では，まず「基本項目」を選択する．
 
 ![image](https://user-images.githubusercontent.com/21374896/157605521-cb49f682-2386-43fb-aaaf-8a58eef4d8b3.png)  
 
@@ -35,6 +41,11 @@ Welcome to the SteraR wiki!
 ![image](https://user-images.githubusercontent.com/21374896/157606623-9f169915-b44d-4345-8362-873196dd3980.png)  
 
 ![image](https://user-images.githubusercontent.com/21374896/157606660-624a8c23-d6ad-483a-a504-248a6e3057db.png)  
+
+　「ダウンロードファイル確認へ」のボタンをクリックすると，ダウンロードファイルリストが表示される．「全てチェック」ボタンをクリックし，「まとめてダウンロード」ボタンをクリックする．  
+
+![image](https://user-images.githubusercontent.com/21374896/157607086-c8b4dece-d165-47d1-aa98-e84669b87084.png)  
+
 
 
 
