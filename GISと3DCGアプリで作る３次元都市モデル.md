@@ -18,5 +18,23 @@ Welcome to the SteraR wiki!
 　インターネット・ブラウザで，国土地理院の「基盤地図情報　ダウンロードサービス」サイト（https://www.gsi.go.jp/kiban/index.html　2022年3月現在）にアクセスする．
 ![image](https://user-images.githubusercontent.com/21374896/157604803-f90a3daf-ecc1-4f1d-b5f6-d4626338fc3b.png)  
 
-![image](https://user-images.githubusercontent.com/21374896/157605521-cb49f682-2386-43fb-aaaf-8a58eef4d8b3.png)
+　ログインする．初めて利用する場合は，新規登録が必要である．IDとパスワードを入力するとアンケートの画面に変わる．それぞれの利用目的をチェックして次に進む．ダウンロードファイル形式を選択する画面では，まず「基本項目」を選択する．
+
+![image](https://user-images.githubusercontent.com/21374896/157605521-cb49f682-2386-43fb-aaaf-8a58eef4d8b3.png)  
+
+　日本地図を選択する地域を拡大表示して，対象のメッシュをクリックして選択する．  
+
+![image](https://user-images.githubusercontent.com/21374896/157606308-a18044b6-4205-476f-b9c9-6de169e07587.png)  
+
+![image](https://user-images.githubusercontent.com/21374896/157606356-ce920f1e-6cbd-4841-846c-a9523bc48a3c.png)  
+
+![image](https://user-images.githubusercontent.com/21374896/157606396-d5c181b7-4862-42c4-8cad-cddadb4b24a4.png)  
+
+　続いて，「DEM」のタブをクリックして表示を切り替え，同様にメッシュをクリックして選択する．  
+
+![image](https://user-images.githubusercontent.com/21374896/157606623-9f169915-b44d-4345-8362-873196dd3980.png)  
+
+![image](https://user-images.githubusercontent.com/21374896/157606660-624a8c23-d6ad-483a-a504-248a6e3057db.png)  
+
+
 
