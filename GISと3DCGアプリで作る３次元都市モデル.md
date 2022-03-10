@@ -16,6 +16,7 @@ Welcome to the SteraR wiki!
 
 ## 基盤地図情報のダウンロード
 　インターネット・ブラウザで，国土地理院の「基盤地図情報　ダウンロードサービス」サイト（https://www.gsi.go.jp/kiban/index.html　2022年3月現在）にアクセスする．
-![image](https://user-images.githubusercontent.com/21374896/157604803-f90a3daf-ecc1-4f1d-b5f6-d4626338fc3b.png)
+![image](https://user-images.githubusercontent.com/21374896/157604803-f90a3daf-ecc1-4f1d-b5f6-d4626338fc3b.png)  
+
 ![image](https://user-images.githubusercontent.com/21374896/157605521-cb49f682-2386-43fb-aaaf-8a58eef4d8b3.png)
 
