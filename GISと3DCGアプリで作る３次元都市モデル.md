@@ -80,5 +80,5 @@ Welcome to the SteraR wiki!
 
 　右下のフォルダーアイコンをクリックし，保存先フォルダーを選択する．最後に，「OK」ボタンをクリックする．変換が終了すると，その結果が表示される．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/162598505-78061f97-844c-4d8a-835e-9fc0e9bdecbd.png" alt="画像名" widh="180" height="120"><br>
+<img src="https://user-images.githubusercontent.com/21374896/162598505-78061f97-844c-4d8a-835e-9fc0e9bdecbd.png" alt="画像名" widh="240" height="180"><br>
 
