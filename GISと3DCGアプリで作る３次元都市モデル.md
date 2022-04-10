@@ -27,7 +27,7 @@ Welcome to the SteraR wiki!
 
 <img src="https://user-images.githubusercontent.com/21374896/157605521-cb49f682-2386-43fb-aaaf-8a58eef4d8b3.png" alt="画像名" widh="480" height="360"><br>
 
-　日本地図を選択する地域を拡大表示して，対象のメッシュをクリックして選択する．<br>
+　日本地図から選択する地域を拡大表示して，対象のメッシュをクリックして選択する．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/157606308-a18044b6-4205-476f-b9c9-6de169e07587.png" alt="画像名" widh="480" height="360"><br>
 
@@ -59,10 +59,10 @@ Welcome to the SteraR wiki!
 　ダウンロードフォルダに「FGDV」という圧縮されたフォルダが保存される．このフォルダをダブルクリックする．「FGDV」という圧縮されていないフォルダがある．これを任意の場所（ドキュメントライブラリなど）にドラッグもしくはコピー＆ペーストする．基盤地図情報等をダウンロードした「PackDLMap」という圧縮されたフォルダも，任意の場所に移動しておく．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/157610318-35e9d3ff-0d66-459a-965e-4ab7a594c074.png" alt="画像名" widh="480" height="360"><br>
-　「FGDV」フォルダを開く．“FGDV”というソフトウェアがある．これをダブルクリックする．すると“基盤地図情報ビューア”が立ち上がる．<br>
+　「FGDV」フォルダを開く．“FGDV”というソフトウェアがある．これをダブルクリックする．すると「基盤地図情報ビューア」が立ち上がる．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/157610544-de83ec32-3861-46ae-9acc-a11d8a2243f3.png" alt="画像名" widh="480" height="360"><br>
-　基盤地図情報の画面に，ダウンロードした「PackDLMap」をドラッグアンドドロップする．すると，全てのデータが表示される．<br>
+　基盤地図情報ビューアの画面に，ダウンロードした「PackDLMap」をドラッグアンドドロップする．すると，全てのデータが表示される．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/157610906-8f433010-eced-4ae0-bf60-43c6e88f135c.png" alt="画像名" widh="480" height="360"><br>
 
