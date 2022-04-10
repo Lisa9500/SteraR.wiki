@@ -34,4 +34,22 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/162601055-7f090006-766b-463d-93ea-a61fd3d82309.png" alt="画像名" widh="360" height="240"><br>
 
+## QGISへのShapeファイル読み込み<br>
+
+　"QGIS Desktop 2.18.28"を起動する<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/162601187-584f714a-1b88-476f-8cd5-4f36ffc8a27d.png" alt="画像名" widh="480" height="360"><br>
+
+　「レイヤ」メニューの「レイヤの追加」－「ベクタレイヤの追加」を選択する．<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/162601236-bcdebe94-9db3-4377-aad0-c6bac5a7a883.png" alt="画像名" widh="240" height="180"><br>
+
+　「ブラウズ」ボタンをクリックし，表示されるダイアログの右下のボタンをクリックして，プルダウンメニューから「ESRI Shapefiles」を選択する．<br>
+　ダウンロードした基盤地図情報のデータをShapeファイルに変換したフォルダーから，「建築物」，「道路縁」．「道路構成線」をCtrlキーを押しながら選択する．
+
+<img src="https://user-images.githubusercontent.com/21374896/162601410-9af02b70-c7df-4ee7-896d-01d6b4e45ec8.png" alt="画像名" widh="240" height="180"><br>
+
+　「開く」ボタンをクリックする．さらに，「開く」ボタンをクリックする．QGISの画面にデータが表示される．<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/162601473-f612867d-d48b-4714-b10d-9c98d5ea9401.png" alt="画像名" widh="480" height="360"><br>
 
