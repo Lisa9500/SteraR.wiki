@@ -54,7 +54,9 @@
 <img src="https://user-images.githubusercontent.com/21374896/164868531-a4a575a3-0c22-4e75-b9a3-83aabeaf0226.png" alt="画像名" widh="480" height="360"><br>
 
 　左下のレイヤパネルで標高メッシュを選択して右クリックし，プロパティを選択する．<br>
-　レイヤプロパティでスタイルタブをクリックする．大きさを0.1程度に変更する．適用ボタンをクリックし，OKボタンを押す．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164869073-020a7cfb-edfd-4ca8-82bf-6e14159619e5.png" alt="画像名" widh="480" height="360"><br>
+<img src="https://user-images.githubusercontent.com/21374896/164870068-773a9d65-35de-4caf-be1d-06fea0dbca2a.png" alt="画像名" widh="480" height="360"><br>
 
+　レイヤプロパティでスタイルタブをクリックする．大きさを0.05程度に変更する．適用ボタンをクリックし，OKボタンを押す．<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164870861-1d53b426-e95e-4cf2-9f88-fd9d1c4659b4.png" alt="画像名" widh="480" height="360"><br>
