@@ -55,7 +55,7 @@
 
 　左下のレイヤパネルで標高メッシュを選択して右クリックし，プロパティを選択する．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164870068-773a9d65-35de-4caf-be1d-06fea0dbca2a.png" alt="画像名" widh="480" height="360"><br>
+<img src="https://user-images.githubusercontent.com/21374896/164870068-773a9d65-35de-4caf-be1d-06fea0dbca2a.png" alt="画像名" widh="360" height="240"><br>
 
 　レイヤプロパティでスタイルタブをクリックする．大きさを0.05程度に変更する．適用ボタンをクリックし，OKボタンを押す．<br>
 
