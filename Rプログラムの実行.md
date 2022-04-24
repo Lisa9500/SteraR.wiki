@@ -8,4 +8,17 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/164957799-b74bb282-25e2-4509-8f44-895e5377334f.png" alt="画像名" widh="480" height="360"><br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164957465-f9841564-1b7c-41f8-8578-40d92e9dfb34.png" alt="画像名" widh="480" height="360"><br>
+　「Tools」メニューの「Global Options」を選択する．「Options」ダイアログの「General」パネルにある「Default working directory」で出力ファイルの保存先を指定する．デフォルトでは「ドキュメントライブラリ」となっている．C:¥dataに変更する．<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164957927-cc0c2617-78d2-4281-a39a-add541c59251.png" alt="画像名" widh="480" height="360"><br>
+
+　Stera_Rを読み込む．「File」メニューの「Open File」を選択する．「Open File」ダイアログで`Stera_R_ver2-22.R`を読み込む．<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164958144-16166128-dc00-4834-a6b2-5d2c15502c39.png" alt="画像名" widh="480" height="360"><br>
+
+
+
+　読みこんだデータを確認したら，左上画面のプログラム（Stera_R）のタブをクリックする．そして，タブの下右側の「Source」をクリックする．「ファイルを選択」のダイアログが表示されるので，先程読みこんだファイルをもう一度指定する．<br>
+
+
+　計算が終了しファイル出力が完了すると，「Default working directory」にfileoutput.daeという名前のファイルができている．<br>
