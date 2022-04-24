@@ -18,6 +18,6 @@
 　OKボタンを押す．<br>
 　C:¥dataフォルダーにbuildjson.csvファイルが作成される．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164952272-8e02292f-ed86-4242-82f4-ad20a3fae46b.png" alt="画像名" widh="320" height="240"><br>
+<img src="https://user-images.githubusercontent.com/21374896/164952272-8e02292f-ed86-4242-82f4-ad20a3fae46b.png" alt="画像名" widh="160" height="120"><br>
 
 　これがRプログラム用の建物データファイルである．<br>
