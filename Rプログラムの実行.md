@@ -16,9 +16,8 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/164958144-16166128-dc00-4834-a6b2-5d2c15502c39.png" alt="画像名" widh="480" height="360"><br>
 
+　プログラムStera_R_ver2-22.Rのタブ下右側の「Source」をクリックする．「ファイルを選択」のダイアログで「buildjson.csv」指定し，Openボタンを押す．<br>
 
+<img src="https://user-images.githubusercontent.com/21374896/164958337-b9c39f15-eee7-4dbe-a69e-5e0aafeb3cd4.png" alt="画像名" widh="480" height="360"><br>
 
-　読みこんだデータを確認したら，左上画面のプログラム（Stera_R）のタブをクリックする．そして，タブの下右側の「Source」をクリックする．「ファイルを選択」のダイアログが表示されるので，先程読みこんだファイルをもう一度指定する．<br>
-
-
-　計算が終了しファイル出力が完了すると，「Default working directory」にfileoutput.daeという名前のファイルができている．<br>
+　計算が終了しファイル出力が完了すると，「Default working directory」にfileoutput.daeという名前のファイルが出力されている．<br>
