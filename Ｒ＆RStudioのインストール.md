@@ -30,6 +30,10 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/164956271-c6a9b9c8-8094-4272-adcc-aa3967782b03.png" alt="画像名" widh="320" height="240"><br>
 
+　デスクトップに作られたＲのショートカットを右クリックして，「プロパティ」を表示する．「互換性」タブをクリックし，「設定」の「管理者としてこのプログラムを実行する」にチェックマークを入れる．<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164957080-a03b2b7d-01e4-42ed-8de1-195f95abb0e8.png" alt="画像名" widh="320" height="240"><br>
+
 ## RStudioのインストール<br>
 
 　“RStudio”のダウンロードサイトにアクセスする．（https://www.rstudio.com/products/rstudio/download/#download）<br>
@@ -47,3 +51,6 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/164956926-8aa1f159-23f3-48b3-9e23-14329f0593c2.png" alt="画像名" widh="320" height="240"><br>
 
+　デスクトップに作られた「RStudio」のショートカットを右クリックして，「プロパティ」を表示する．「互換性」タブをクリックし，「設定」の「管理者としてこのプログラムを実行する」にチェックマークを入れる．
+
+<img src="https://user-images.githubusercontent.com/21374896/164957115-cd029de5-c22c-4e17-9a31-18e74a89d222.png" alt="画像名" widh="320" height="240"><br>
