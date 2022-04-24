@@ -12,6 +12,7 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/162599642-10b87cdf-1bae-431e-8a5a-24276d88faa4.png" alt="画像名" widh="480" height="360"><br>
 
+　QGISへのデータ読み込みが完了する．<br>
 　ダウンロードしたインストーラーをダブルクリックして，インストールする．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/162600827-8cf6d3aa-c138-43b5-97a0-67f5a1c7f2ad.png" alt="画像名" widh="360" height="240"><br>
