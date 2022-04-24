@@ -61,3 +61,5 @@
 　レイヤプロパティでスタイルタブをクリックする．大きさを0.05程度に変更する．適用ボタンをクリックし，OKボタンを押す．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/164870861-1d53b426-e95e-4cf2-9f88-fd9d1c4659b4.png" alt="画像名" widh="480" height="360"><br>
+
+　QGISへのデータ読み込みが完了する．<br>
