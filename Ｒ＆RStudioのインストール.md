@@ -3,13 +3,26 @@
 　“R”のダウンロードサイトにアクセスする．（https://cran.ism.ac.jp/）<br>
 　「Download and Install R」からそれぞれのOSに対応したヴァージョンをダウンロードする．Windowsの場合は，３行目の「Download R for Windows」をクリックする．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164955894-5f6f2b0f-8d60-4b9f-84b2-f5cd93a06c9a.png" alt="画像名" widh="320" height="240"><br>
+<img src="https://user-images.githubusercontent.com/21374896/164955894-5f6f2b0f-8d60-4b9f-84b2-f5cd93a06c9a.png" alt="画像名" widh="480" height="360"><br>
 
 　「R for Windows」の画面では「base」をクリックする．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164955935-1d8524cc-82f2-464b-95bc-4bd78cd3e1ec.png" alt="画像名" widh="320" height="240"><br>
+<img src="https://user-images.githubusercontent.com/21374896/164955935-1d8524cc-82f2-464b-95bc-4bd78cd3e1ec.png" alt="画像名" widh="480" height="360"><br>
+
 
 　表示された画面の上方に例えば「Download R-4.2.0 for Windows」と表示された個所をクリックする．<br>
 
-<img src="https://user-images.githubusercontent.com/21374896/164955935-1d8524cc-82f2-464b-95bc-4bd78cd3e1ec.png" alt="画像名" widh="320" height="240"><br>
-　
+<img src="https://user-images.githubusercontent.com/21374896/164955935-1d8524cc-82f2-464b-95bc-4bd78cd3e1ec.png" alt="画像名" widh="480" height="360"><br>
+
+　ダウンロードしたファイルをダブルクリックしてインストールする．「コンポーネントの選択」のダイアログでは，使用するマシン（PC）に合わせて「32-bit Files」か「64-bit Files」を選ぶ．「起動時オプション」の画面では「はい（カスタマイズする）」を選ぶ．「表示モード」ではSDI（複数のウインドウを使用して表示）を選ぶ．「ヘルプの表示方法」はHTMLヘルプを選ぶ．<br>
+
+![image](https://user-images.githubusercontent.com/21374896/164956149-e82b09d8-cb31-4e15-9885-70d01b59093d.png)
+
+![image](https://user-images.githubusercontent.com/21374896/164956152-2dbe8201-2713-422a-97f8-e664e170aa16.png)
+
+![image](https://user-images.githubusercontent.com/21374896/164956160-1ab3214f-7f81-4839-9efe-5505dd508843.png)
+
+![image](https://user-images.githubusercontent.com/21374896/164956169-71fb6860-e1d9-46d5-94bd-8ba989309fc4.png)
+
+![image](https://user-images.githubusercontent.com/21374896/164956180-b971c62a-9925-4218-80f0-ac1452076891.png)
+
