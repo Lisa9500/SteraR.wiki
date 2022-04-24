@@ -14,7 +14,7 @@
 
 <img src="https://user-images.githubusercontent.com/21374896/164955935-1d8524cc-82f2-464b-95bc-4bd78cd3e1ec.png" alt="画像名" widh="480" height="360"><br>
 
-　ダウンロードしたファイルをダブルクリックしてインストールする．「コンポーネントの選択」のダイアログでは，使用するマシン（PC）に合わせて「32-bit Files」か「64-bit Files」を選ぶ．「起動時オプション」の画面では「はい（カスタマイズする）」を選ぶ．<br>
+　ダウンロードしたファイルをダブルクリックしてインストールする．「コンポーネントの選択」のダイアログでは，使用するマシン（PC）に合わせて「32-bit Files」か「64-bit Files」を選ぶ．「起動時オプション」の画面では「いいえ（デフォルトのまま）」を選ぶ．<br>
 
 <img src="https://user-images.githubusercontent.com/21374896/164956149-e82b09d8-cb31-4e15-9885-70d01b59093d.png" alt="画像名" widh="320" height="240"><br>
 
@@ -29,3 +29,11 @@
 <img src="https://user-images.githubusercontent.com/21374896/164956255-5a770bbb-3cab-489f-82f7-dd787b023221.png" alt="画像名" widh="320" height="240"><br>
 
 <img src="https://user-images.githubusercontent.com/21374896/164956271-c6a9b9c8-8094-4272-adcc-aa3967782b03.png" alt="画像名" widh="320" height="240"><br>
+
+## RStudioのインストール<br>
+
+　“RStudio”のダウンロードサイトにアクセスする．（https://www.rstudio.com/products/rstudio/download/#download）<br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164956568-69784c97-ecd1-42a0-ad18-60c3e314cf9b.png" alt="画像名" widh="480" height="360"><br>
+
+　Windowsの場合は，「DOWNLOAD RSTUDIO FOR WINDOWS」をクリックする．<br>
