@@ -37,3 +37,13 @@
 <img src="https://user-images.githubusercontent.com/21374896/164956568-69784c97-ecd1-42a0-ad18-60c3e314cf9b.png" alt="画像名" widh="480" height="360"><br>
 
 　Windowsの場合は，「DOWNLOAD RSTUDIO FOR WINDOWS」をクリックする．<br>
+　ダウンロードしたファイルをダブルクリックしてインストールする．
+
+<img src="https://user-images.githubusercontent.com/21374896/164956869-dac5089d-063b-4f92-a39f-861a58834844.png" alt="画像名" widh="320" height="240"><br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164956881-322b1910-caeb-4de3-84cf-bbb9dad08f17.png" alt="画像名" widh="320" height="240"><br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164956889-b4f204fc-297c-450c-be32-527acd9ac27e.png" alt="画像名" widh="320" height="240"><br>
+
+<img src="https://user-images.githubusercontent.com/21374896/164956926-8aa1f159-23f3-48b3-9e23-14329f0593c2.png" alt="画像名" widh="320" height="240"><br>
+
